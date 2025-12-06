@@ -1,0 +1,86 @@
+/* Import font yang bagus dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap');
+
+/* Gaya Global */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    /* Warna latar belakang lembut */
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Bagian Hero (Sangat Penting) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/background.jpg');
+    /* Ganti dengan gambar yang Anda suka */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    /* Memenuhi tinggi viewport */
+    animation: fadeIn 2s ease-out;
+    /* Animasi awal */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Tombol Utama */
+.custom-button {
+    border: 2px solid white;
+    transition: all 0.3s ease;
+}
+
+.custom-button:hover {
+    background-color: white;
+    color: #4CAF50 !important;
+    /* Warna hover yang segar */
+    transform: scale(1.05);
+}
+
+/* Kartu Pesan Utama */
+.custom-card {
+    border-radius: 15px;
+    background-color: #ffffff;
+    border: none;
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    /* Efek melayang saat di-hover */
+}
+
+/* Galeri Foto */
+.hover-grow {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.hover-grow:hover {
+    transform: scale(1.08);
+    /* Foto sedikit membesar saat di-hover */
+}
+
+/* Responsivitas (Mobile View) */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+}
